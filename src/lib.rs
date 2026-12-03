@@ -1,6 +1,6 @@
 //! SigmaOS-apt-extracttemplates — debconf Templates file parser.
 //!
-//! Inspired by Debian's `apt-extracttemplates` / `debconf`: parses the
+//! SigmaOS-native component's `apt-extracttemplates` / `debconf`: parses the
 //! `Templates` index (which ships package template text for `debconf`) into
 //! structured records — `Template:` name, `Description:` short+long text,
 //! optional `Description-md5`, and `Type`/`Section` fields — so templates can
