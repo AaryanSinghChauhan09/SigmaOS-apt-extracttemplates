@@ -82,7 +82,10 @@ impl Templates {
         for raw in input.lines() {
             let line = raw.trim_end();
             if line.trim().is_empty() {
-                if have { t.insert(std::mem::take(&mut cur)); have = false; }
+                if have {
+                    t.insert(std::mem::take(&mut cur));
+                    have = false;
+                }
                 cont_field = None;
                 continue;
             }
@@ -102,19 +105,27 @@ impl Templates {
                         }
                     }
                     "Description-md5" => {
-                        cur.md5 = Some(format!("{} {}", cur.md5.take().unwrap_or_default(), add).trim().to_string());
+                        cur.md5 = Some(
+                            format!("{} {}", cur.md5.take().unwrap_or_default(), add)
+                                .trim()
+                                .to_string(),
+                        );
                     }
                     _ => {}
                 }
                 continue;
             }
             cont_field = None;
-            let Some((key, val)) = line.split_once(':') else { continue };
+            let Some((key, val)) = line.split_once(':') else {
+                continue;
+            };
             let key = key.trim();
             let val = val.trim();
             match key {
                 "Template" => {
-                    if have { t.insert(std::mem::take(&mut cur)); }
+                    if have {
+                        t.insert(std::mem::take(&mut cur));
+                    }
                     cur.name = val.to_string();
                     cur.package = val.split('/').next().unwrap_or("").to_string();
                     have = true;
@@ -127,18 +138,29 @@ impl Templates {
                     cur.md5 = Some(val.to_string());
                     cont_field = Some("Description-md5".into());
                 }
-                "Type" => { cur.kind = Some(val.to_string()); }
-                "Section" => { cur.section = Some(val.to_string()); }
+                "Type" => {
+                    cur.kind = Some(val.to_string());
+                }
+                "Section" => {
+                    cur.section = Some(val.to_string());
+                }
                 _ => {}
             }
         }
-        if have { t.insert(cur); }
+        if have {
+            t.insert(cur);
+        }
         Ok(t)
     }
 
     fn insert(&mut self, t: Template) {
-        if t.name.is_empty() { return; }
-        self.by_package.entry(t.package.clone()).or_default().push(t.name.clone());
+        if t.name.is_empty() {
+            return;
+        }
+        self.by_package
+            .entry(t.package.clone())
+            .or_default()
+            .push(t.name.clone());
         self.by_name.insert(t.name.clone(), t);
     }
 
