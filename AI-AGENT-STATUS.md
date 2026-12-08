@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~364 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add wiki/Home.md staging page (35 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
