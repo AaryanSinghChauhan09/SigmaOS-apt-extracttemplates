@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apt-extracttemplates
 - **Description:** debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
-- **Implementation:** Rust crate — 2 source file(s), ~364 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~365 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add AI-AGENT-STATUS.md (generated component status + agent rules) (9 hours ago)
+- **Last commit:** apt-extracttemplates: preserve extended-description line structure (2 hours ago)
 - **Working tree:** clean
 
 ## Connection status
