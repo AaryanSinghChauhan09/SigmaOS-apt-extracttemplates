@@ -366,7 +366,7 @@ mod tests {
         let input = "Template: foo/method\nPackage: foo\nSource: foo-src\n\
                      Files: templates/en/foo/templates\n \
                      templates/fr/foo/templates\n\
-                     Choices: yes, no\nChoices-C: yes\\tyes\n\
+                     Choices: yes, no\nChoices-C: yes\tyes\n\
                      Default: yes\nPriority: important\n\
                      Description: Foo\n Foo desc.\n";
         let t = Templates::parse(input).unwrap();
@@ -397,7 +397,7 @@ mod tests {
         let entries = parse_md5sums(
             "d41d8cd98f00b204e9800998ecf8427e 0 ./empty\n\
              # comment\n\
-             5eb63bbbe01eeed093cb22bb8f5acdc3 2 ./ab\n",
+             187ef4436122d1cc2f40dc2b92f0eba0 2 ./ab\n",
         );
         assert_eq!(entries.len(), 2);
         assert_eq!(entries[0].size, 0);
