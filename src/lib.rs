@@ -97,10 +97,11 @@ impl Templates {
                 let add = line.trim();
                 match f.as_str() {
                     "Description" => {
+                        // extended description keeps its line structure
                         if cur.long.is_empty() {
                             cur.long = add.to_string();
                         } else {
-                            cur.long.push(' ');
+                            cur.long.push('\n');
                             cur.long.push_str(add);
                         }
                     }
