@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apt-extracttemplates-maintenance
-description: Maintain SigmaOS-apt-extracttemplates (system): debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
+description: "Maintain SigmaOS-apt-extracttemplates (system): debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
 ---
 
 # SigmaOS-apt-extracttemplates Maintenance & Parity Skill
