@@ -4,7 +4,7 @@ debconf Templates index parser: Template/Description/md5/Type/Section fields, by
 
 ## Overview
 
-`SigmaOS-apt-extracttemplates` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-apt-extracttemplates` — debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
