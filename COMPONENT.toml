@@ -7,7 +7,7 @@ description = "debconf Templates index parser: Template/Description/md5/Type/Sec
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["apt-extracttemplates", "sigmaos-apt-extracttemplates"]
 depends_on = []
 
 [maturity]
