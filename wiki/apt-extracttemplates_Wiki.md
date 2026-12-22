@@ -4,7 +4,7 @@ debconf Templates index parser: Template/Description/md5/Type/Section fields, by
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `apt-extracttemplates`, `sigmaos-apt-extracttemplates`
 - **Maturity:** Implemented
 - **Language:** rust
 
