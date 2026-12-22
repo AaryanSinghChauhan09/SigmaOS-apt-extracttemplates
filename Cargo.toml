@@ -2,7 +2,7 @@
 name = "apt-extracttemplates"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS SigmaOS-apt-extracttemplates component - SigmaOS-native component"
+description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates"
 
