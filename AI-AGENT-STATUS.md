@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apt-extracttemplates
 - **Description:** debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
-- **Implementation:** Rust — 3 source file(s), ~598 LOC + 3 shell script(s), ~208 LOC
+- **Implementation:** Rust — 3 source file(s), ~598 LOC + 3 shell script(s), ~209 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
