@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
