@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-apt-extracttemplates` code, tests, ma
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "apt-extracttemplates", "sigmaos-apt-extracttemplates" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
