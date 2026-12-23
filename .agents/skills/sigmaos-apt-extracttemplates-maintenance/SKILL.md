@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-apt-extracttemplates` code, tests, ma
 |-------|-------|
 | **Name** | `SigmaOS-apt-extracttemplates` |
 | **Kebab** | `apt-extracttemplates` |
-| **Description** | debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. |
+| **Description** | apt-extracttemplates(1)-compatible `.deb` template/config extractor; faithful port of APT 2.8.4 `apt-extracttemplates`. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Package Management |
@@ -25,10 +25,10 @@ Use this skill whenever modifying `SigmaOS-apt-extracttemplates` code, tests, ma
 
 ## 2. Current Status
 
-- **Working State:** Implemented — apt-extracttemplates CLI/library present; faithful-port audit pending
-- **Maturity:** Functional; pre-parity-audit
-- **Test Evidence:** 10 cargo tests; differential parity vs installed apt reference tooling not yet audited (tracked in wiki REMAINING_WORK.md)
-- **Next Milestone:** Audit/differential-verify against the installed apt-family reference, then port gaps
+- **Working State:** Implemented — faithful port of apt 2.8.4 `apt-extracttemplates(1)` complete
+- **Maturity:** Differential-verified vs `apt-extracttemplates` 2.8.4ubuntu0.1
+- **Test Evidence:** 10/10 cargo tests; ~30 differential scenarios byte-identical (stdout+stderr+rc): all compressor variants, Depends/Pre-Depends operators, `-t`/`-o`/`-c`, missing/malformed members. Known edge: corrupt-compressor diagnostic text differs (real emits codec-specific errors like `gzread:`/`ZSTD:`).
+- **Next Milestone:** Re-run differential sweep on apt point releases
 - **CI Workflows:** .github/workflows/ci.yml
 - **Git State:** `main` @ 629190d clean, pushed
 

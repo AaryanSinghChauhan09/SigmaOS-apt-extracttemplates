@@ -1,8 +1,8 @@
 # SigmaOS-apt-extracttemplates
 
-`apt-extracttemplates`-compatible debconf `Templates` index query tool
-for SigmaOS — lists template names, shows a template, and reports which
-package owns each template.
+`apt-extracttemplates`-compatible `.deb` template/config extractor for
+SigmaOS — a faithful port of the APT 2.8.4 tool used by debconf(1) to
+decode `templates`/`config` members out of Debian packages.
 
 - **Category:** Package Management
 - **Engine:** package_manager
@@ -11,14 +11,19 @@ package owns each template.
 ## Usage
 
 ```sh
-apt-extracttemplates [--file PATH|-] names              # list template names
-apt-extracttemplates show <name>        # show a template
-apt-extracttemplates pkg <package>      # templates owned by a package
+apt-extracttemplates file1.deb [file2.deb ...]
+apt-extracttemplates -t DIR file.deb     # temp output dir (TMPDIR fallback)
+apt-extracttemplates -c FILE.deb         # extra apt.conf config file
+apt-extracttemplates -o Opt::Key=Val.deb # ad-hoc config option
 ```
 
-Queries a deb822 `Templates` index file; template records carry
-`Package:`, `Type:`, and `Description:` fields rendered in the
-reference tool's format.
+For each `.deb` the tool extracts the `templates` and `config` members
+from `control.tar`, writes them to `<tmpdir>/<pkg>.template.XXXXXX` and
+`<pkg>.config.XXXXXX`, and prints
+`<pkg> <installed-version> <template-path> <config-path>` on stdout —
+consumed directly by debconf(1). Packages whose `Depends:`/`Pre-Depends:`
+on `debconf` cannot be satisfied by the installed debconf version are
+skipped silently.
 
 ## Build & Test
 

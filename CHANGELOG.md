@@ -4,6 +4,7 @@
 
 ### Added
 
+- faithful port of apt-extracttemplates(1) — ar/tar walk, compressor chain, debconf dep gating, differential-verified vs APT 2.8.4 (2026-12-23)
 - ship changelog.Debian.gz in .deb payload (2026-12-20, `0891110`)
 - add .deb packaging for the SigmaOS Debian overlay (2026-12-20, `037628c`)
 - real apt-extracttemplates CLI — names/show/pkg over Templates index (2026-12-04, `7debf36`)

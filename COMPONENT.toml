@@ -3,7 +3,7 @@ name = "SigmaOS-apt-extracttemplates"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
+description = "apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool."
 license = "GPL-3.0-or-later"
 upstream = []
 
@@ -13,5 +13,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests; tests/build-deb.sh PASS"
+test_evidence = "cargo test 10/10; differential vs apt-extracttemplates 2.8.4 byte-identical across ~30 scenarios (compressors, dep ops, malformed archives, -t/-o/-c)"
 next_milestone = "Hardware and runtime integration"

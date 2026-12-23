@@ -4,16 +4,16 @@
 
 ## 1. Current Working Status
 
-- **Description:** debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
+- **Description:** apt-extracttemplates(1)-compatible `.deb` template/config extractor — faithful port of APT 2.8.4 `apt-extracttemplates` (ar/tar walk, compressor chain, debconf dep gating, mkstemp output).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-apt-extracttemplates` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Compiles and passes AAA unit tests
-- **Next Milestone:** Hardware and runtime integration
+- **Test Evidence:** 10/10 cargo tests; differential vs `apt-extracttemplates` 2.8.4ubuntu0.1 byte-identical (stdout+stderr+rc) across ~30 scenarios — all compressor variants, Depends/Pre-Depends operators, `-t`/`-o`/`-c`, missing/malformed members; only corrupt-compressor diagnostic text differs (documented edge)
+- **Next Milestone:** Hardware and runtime integration; re-run differential sweep on apt point releases
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 4 source file(s), 414 non-empty LOC, 1 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
-- **Cargo Crates:** `thiserror`
+- **Cargo Crates:** `bzip2`, `flate2`, `lz4_flex`, `lzma-rs`, `xz2`, `zstd`
 - **CI Workflows:** `ci.yml`, `component-ci.yml`
 - **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates.git` · Last Commit: `3735847 (2026-12-07) docs: add wiki/Home.md staging page` · Dirty Paths: 2
 

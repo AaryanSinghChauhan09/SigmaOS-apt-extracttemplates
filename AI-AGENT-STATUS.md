@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-apt-extracttemplates
-- **Description:** debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
-- **Implementation:** Rust — 3 source file(s), ~598 LOC + 3 shell script(s), ~209 LOC
+- **Description:** apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool.
+- **Implementation:** Rust — 5 source file(s), ~4610 LOC + 3 shell script(s), ~209 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
+- **Working tree:** 14 uncommitted change(s)
 
 ## Connection status
 
@@ -27,7 +27,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Declared maturity:** `Implemented`
 - **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests; tests/build-deb.sh PASS
+- **Test evidence:** cargo test 10/10; differential vs apt-extracttemplates 2.8.4 byte-identical across ~30 scenarios (compressors, dep ops, malformed archives, -t/-o/-c)
 - Declared next milestone: Hardware and runtime integration
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).

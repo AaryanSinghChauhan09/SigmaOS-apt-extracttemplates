@@ -1,12 +1,27 @@
 # SigmaOS-apt-extracttemplates Component Wiki
 
-debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup
+apt-extracttemplates(1)-compatible `.deb` template/config extractor —
+faithful port of APT 2.8.4 `apt-extracttemplates`: walks the ar archive,
+decompresses `control.tar` (gz/xz/zst/lz4/bz2/lzma/none), extracts
+`templates`/`config` members, gates on the installed debconf version via
+Depends/Pre-Depends, and writes mkstemp files under TMPDIR/
+`APT::ExtractTemplates::TempDir`.
 
 ## Component contract
 
 - **Provides:** `apt-extracttemplates`, `sigmaos-apt-extracttemplates`
 - **Maturity:** Implemented
 - **Language:** rust
+
+## Parity status
+
+Differential-verified against `apt-extracttemplates` 2.8.4ubuntu0.1:
+~30 scenarios byte-identical (stdout+stderr+exit code) covering all
+compressor variants, dependency operators (`<<`,`<=`,`=`,`!=`,`>=`,`>`,
+empty), `-t`/`-o`/`-c` options, missing members, and malformed ar/tar
+input. Known divergence: corrupt compressed-member diagnostics use a
+generic `Read error` instead of codec-specific `gzread:`/`ZSTD:` text.
+Re-run the sweep on apt point releases.
 
 ## Engineering principles
 

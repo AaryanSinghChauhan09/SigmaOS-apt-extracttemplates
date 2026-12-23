@@ -1,10 +1,10 @@
 # SigmaOS-apt-extracttemplates
 
-debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
+apt-extracttemplates(1)-compatible `.deb` template/config extractor (faithful port of APT 2.8.4).
 
 ## Overview
 
-`SigmaOS-apt-extracttemplates` — debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. It follows the fleet-wide
+`SigmaOS-apt-extracttemplates` — apt-extracttemplates(1)-compatible `.deb` template/config extractor (faithful port of APT 2.8.4). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
