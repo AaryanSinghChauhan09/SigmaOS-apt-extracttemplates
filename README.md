@@ -50,6 +50,12 @@ Ships as `sigmaos-apt-extracttemplates` in the `trixie-sigmaos` apt overlay — 
 release gates (signed publish, HTTPS hosting, installed-system
 verification) are tracked in `STATUS.md` "Debian-track readiness".
 
+## What's next
+
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) — overlay publish pipeline
