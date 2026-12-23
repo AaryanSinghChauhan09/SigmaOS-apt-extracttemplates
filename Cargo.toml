@@ -2,7 +2,7 @@
 name = "apt-extracttemplates"
 version = "0.1.0"
 edition = "2021"
-description = "apt-extracttemplates(1)-compatible .deb template/config extractor for debconf."
+description = "apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool."
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates"
 
