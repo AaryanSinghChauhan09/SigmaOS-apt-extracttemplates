@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** apt-extracttemplates(1)-compatible `.deb` template/config extractor — faithful port of APT 2.8.4 `apt-extracttemplates` (ar/tar walk, compressor chain, debconf dep gating, mkstemp output).
+- **Description:** apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-apt-extracttemplates` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
