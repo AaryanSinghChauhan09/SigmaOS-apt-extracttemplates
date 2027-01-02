@@ -1,0 +1,1 @@
+**SigmaOS-apt-extracttemplates** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
