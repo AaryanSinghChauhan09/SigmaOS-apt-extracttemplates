@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [apt-extracttemplates_Wiki](apt-extracttemplates_Wiki.md) — SigmaOS-apt-extracttemplates Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-apt-extracttemplates — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-apt-extracttemplates — Regression Matrix
 - [SIGMAOS-APT-EXTRACTTEMPLATES_Wiki](SIGMAOS-APT-EXTRACTTEMPLATES_Wiki.md) — SigmaOS-SigmaOS-apt-extracttemplates Component Wiki
 
